@@ -1,0 +1,148 @@
+2025-09-20 23:01:11,808 - Server started on localhost:8080
+2025-09-20 23:01:19,904 - New connection from ('127.0.0.1', 50052)
+2025-09-20 23:01:19,904 - Request: 1.0
+SET testkey testvalue
+2025-09-20 23:01:19,904 - Response: 200 OK
+2025-09-20 23:01:19,904 - Connection closed
+2025-09-20 23:01:20,010 - New connection from ('127.0.0.1', 50053)
+2025-09-20 23:01:20,010 - Request: 1.0
+GET testkey
+2025-09-20 23:01:20,010 - Response: 200 OK
+testvalue
+2025-09-20 23:01:20,010 - Connection closed
+2025-09-20 23:01:20,116 - New connection from ('127.0.0.1', 50054)
+2025-09-20 23:01:20,117 - Request: 1.0
+DEL testkey
+2025-09-20 23:01:20,117 - Response: 200 OK
+2025-09-20 23:01:20,117 - Connection closed
+2025-09-20 23:01:20,223 - New connection from ('127.0.0.1', 50055)
+2025-09-20 23:01:20,223 - Request: 1.0
+DEL nonexist
+2025-09-20 23:01:20,223 - Response: 404 NOT_FOUND
+2025-09-20 23:01:20,223 - Connection closed
+2025-09-20 23:01:20,329 - New connection from ('127.0.0.1', 50056)
+2025-09-20 23:01:20,330 - Request: 1.0
+STATS
+2025-09-20 23:01:20,330 - Response: 200 OK
+0
+2025-09-20 23:01:20,330 - Connection closed
+2025-09-20 23:01:20,434 - New connection from ('127.0.0.1', 50057)
+2025-09-20 23:01:20,435 - Request: SET key value
+2025-09-20 23:01:20,435 - Response: 400 BAD_REQUEST
+2025-09-20 23:01:20,435 - Connection closed
+2025-09-20 23:01:20,541 - New connection from ('127.0.0.1', 50058)
+2025-09-20 23:01:20,541 - Request: 1.0
+SET key
+2025-09-20 23:01:20,542 - Response: 400 BAD_REQUEST Invalid SET format, missing value
+2025-09-20 23:01:20,542 - Connection closed
+2025-09-20 23:01:20,648 - New connection from ('127.0.0.1', 50059)
+2025-09-20 23:01:20,648 - Request: 1.0
+UNKNOWN cmd
+2025-09-20 23:01:20,648 - Response: 400 BAD_REQUEST Unknown command
+2025-09-20 23:01:20,649 - Connection closed
+2025-09-20 23:01:20,755 - New connection from ('127.0.0.1', 50060)
+2025-09-20 23:01:20,756 - Request: 1.0
+GET nonexist
+2025-09-20 23:01:20,757 - Response: 404 NOT_FOUND
+2025-09-20 23:01:20,757 - Connection closed
+2025-09-20 23:01:45,021 - New connection from ('127.0.0.1', 50061)
+2025-09-20 23:01:45,021 - Request: 1.0
+SET testkey testvalue
+2025-09-20 23:01:45,021 - Response: 200 OK
+2025-09-20 23:01:45,021 - Connection closed
+2025-09-20 23:01:45,127 - New connection from ('127.0.0.1', 50062)
+2025-09-20 23:01:45,128 - Request: 1.0
+GET testkey
+2025-09-20 23:01:45,128 - Response: 200 OK
+testvalue
+2025-09-20 23:01:45,128 - Connection closed
+2025-09-20 23:01:45,234 - New connection from ('127.0.0.1', 50063)
+2025-09-20 23:01:45,235 - Request: 1.0
+DEL testkey
+2025-09-20 23:01:45,235 - Response: 200 OK
+2025-09-20 23:01:45,235 - Connection closed
+2025-09-20 23:01:45,337 - New connection from ('127.0.0.1', 50064)
+2025-09-20 23:01:45,337 - Request: 1.0
+DEL nonexist
+2025-09-20 23:01:45,337 - Response: 404 NOT_FOUND
+2025-09-20 23:01:45,337 - Connection closed
+2025-09-20 23:01:45,441 - New connection from ('127.0.0.1', 50065)
+2025-09-20 23:01:45,441 - Request: 1.0
+STATS
+2025-09-20 23:01:45,442 - Response: 200 OK
+0
+2025-09-20 23:01:45,442 - Connection closed
+2025-09-20 23:01:45,548 - New connection from ('127.0.0.1', 50066)
+2025-09-20 23:01:45,548 - Request: SET key value
+2025-09-20 23:01:45,548 - Response: 400 BAD_REQUEST
+2025-09-20 23:01:45,548 - Connection closed
+2025-09-20 23:01:45,654 - New connection from ('127.0.0.1', 50067)
+2025-09-20 23:01:45,654 - Request: 1.0
+SET key
+2025-09-20 23:01:45,654 - Response: 400 BAD_REQUEST Invalid SET format, missing value
+2025-09-20 23:01:45,654 - Connection closed
+2025-09-20 23:01:45,760 - New connection from ('127.0.0.1', 50068)
+2025-09-20 23:01:45,760 - Request: 1.0
+UNKNOWN cmd
+2025-09-20 23:01:45,760 - Response: 400 BAD_REQUEST Unknown command
+2025-09-20 23:01:45,760 - Connection closed
+2025-09-20 23:01:45,863 - New connection from ('127.0.0.1', 50069)
+2025-09-20 23:01:45,864 - Request: 1.0
+GET nonexist
+2025-09-20 23:01:45,864 - Response: 404 NOT_FOUND
+2025-09-20 23:01:45,864 - Connection closed
+2025-09-20 23:03:20,575 - New connection from ('127.0.0.1', 50075)
+2025-09-20 23:03:21,852 - Request: 1.0\nSET testkey testvalue\n\n
+2025-09-20 23:03:21,853 - Response: 400 BAD_REQUEST
+2025-09-20 23:03:22,599 - Request: 
+2025-09-20 23:03:22,600 - Response: 400 BAD_REQUEST
+2025-09-20 23:03:28,193 - Connection closed
+2025-09-20 23:04:00,144 - New connection from ('127.0.0.1', 50077)
+2025-09-20 23:04:01,538 - Request: 1.0
+SET testkey testvalue
+2025-09-20 23:04:01,539 - Response: 200 OK
+2025-09-20 23:04:24,007 - Request: (nhấn Enter hai lần)
+2025-09-20 23:04:24,008 - Response: 400 BAD_REQUEST
+2025-09-20 23:04:24,924 - Request: 1.0
+2025-09-20 23:04:24,924 - Response: 400 BAD_REQUEST
+2025-09-20 23:04:26,284 - Request: SET keyhanhlt hell0o world
+2025-09-20 23:04:26,285 - Response: 400 BAD_REQUEST
+2025-09-20 23:04:28,967 - Request: 
+2025-09-20 23:04:28,967 - Response: 400 BAD_REQUEST
+2025-09-20 23:04:29,533 - Request: 
+2025-09-20 23:04:29,533 - Response: 400 BAD_REQUEST
+2025-09-20 23:04:54,967 - Request: 1.0
+2025-09-20 23:04:54,967 - Response: 400 BAD_REQUEST
+2025-09-20 23:05:47,874 - Request: SET keyhanhlt hiiiii1.0
+SET keyhanhlt hell0o world
+2025-09-20 23:05:47,874 - Response: 400 BAD_REQUEST Missing or invalid version
+2025-09-20 23:05:54,595 - Connection closed
+2025-09-20 23:06:01,556 - New connection from ('127.0.0.1', 50079)
+2025-09-20 23:06:03,449 - Request: nc localhost 8080
+1.0
+SET keyhanhlt hell0o world
+2025-09-20 23:06:03,450 - Response: 400 BAD_REQUEST Missing or invalid version
+2025-09-20 23:06:17,541 - Connection closed
+2025-09-20 23:06:19,375 - New connection from ('127.0.0.1', 50080)
+2025-09-20 23:06:20,321 - Request: 1.0
+SET keyhanhlt hell0o world
+2025-09-20 23:06:20,322 - Response: 200 OK
+2025-09-20 23:06:20,579 - Request: (Enter hai lần)
+2025-09-20 23:06:20,579 - Response: 400 BAD_REQUEST
+2025-09-20 23:07:16,648 - Request: 1.0
+2025-09-20 23:07:16,648 - Response: 400 BAD_REQUEST
+2025-09-20 23:07:29,551 - Request: SET hanhlt01 cute xinh dep1.0
+2025-09-20 23:07:29,551 - Response: 400 BAD_REQUEST
+2025-09-20 23:07:31,506 - Connection closed
+2025-09-20 23:07:34,041 - New connection from ('127.0.0.1', 50081)
+2025-09-20 23:07:36,549 - Request: 1.0
+2025-09-20 23:07:36,550 - Response: 400 BAD_REQUEST
+2025-09-20 23:08:52,629 - Connection closed
+2025-09-20 23:08:54,197 - New connection from ('127.0.0.1', 50083)
+2025-09-20 23:08:55,095 - Request: 1.0
+SET testkey testvalue
+2025-09-20 23:08:55,095 - Response: 200 OK
+2025-09-20 23:09:06,151 - Request: 1.0
+SET hanhlt testvalue
+2025-09-20 23:09:06,152 - Response: 200 OK
+2025-09-20 23:09:26,952 - Server started on localhost:8080
